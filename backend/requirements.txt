@@ -1,0 +1,9 @@
+fastapi>=0.115.0
+uvicorn[standard]>=0.31.0
+pandas>=2.2.0
+numpy>=2.0.0
+yfinance>=0.2.54
+networkx>=3.3
+requests>=2.32.0
+python-dotenv>=1.0.1
+scikit-learn>=1.5.2

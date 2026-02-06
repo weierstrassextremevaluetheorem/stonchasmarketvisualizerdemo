@@ -1,0 +1,47 @@
+@import url("https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=IBM+Plex+Mono:wght@400;500&display=swap");
+
+:root {
+  --ink-1: #eef6fd;
+  --ink-2: #d7e5ef;
+  --ink-muted: #a9bece;
+  --bg-1: #081722;
+  --bg-2: #0d2233;
+  --bg-3: #132f43;
+  font-family: "Space Grotesk", "Segoe UI", sans-serif;
+  line-height: 1.45;
+  font-weight: 400;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+  background:
+    radial-gradient(circle at 12% 18%, rgba(247, 166, 48, 0.16), transparent 42%),
+    radial-gradient(circle at 82% 4%, rgba(60, 151, 179, 0.2), transparent 35%),
+    linear-gradient(180deg, var(--bg-3), var(--bg-2) 48%, var(--bg-1));
+  color: var(--ink-1);
+}
+
+#root {
+  min-height: 100vh;
+}
+
+a {
+  color: inherit;
+}
+
+input,
+textarea,
+select,
+button {
+  font: inherit;
+}
